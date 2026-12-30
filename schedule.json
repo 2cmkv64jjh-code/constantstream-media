@@ -3,32 +3,6 @@
  "time_zone": "America/New_York",
  "posts": [
   {
-   "date": "2026-12-29",
-   "not_before": "11:30",
-   "name": "2026-12-29-departures",
-   "video_url": "https://2cmkv64jjh-code.github.io/constantstream-media/reels/2026-12-29-departures.mp4",
-   "cover_url": "https://2cmkv64jjh-code.github.io/constantstream-media/reels/2026-12-29-departures-cover.jpg",
-   "story": true,
-   "caption": "Rent has never once sent an auto-reply.\n\nThe client is away. The vendor is away. The bills came to work.\n\nWhat are you still doing this week that nobody sees?\n\nApply at constantstream.inc. Link in bio.\n\nFunding subject to underwriting review. Not all businesses qualify. Some products are purchases of future receivables, not loans.\n\n#smallbusinessowner #smallbusiness #outofoffice #ownerlife #businessowner #openforbusiness #entrepreneurlife",
-   "sha256": {
-    "2026-12-29-departures.mp4": "aa8dc3a265e59a9ede7b9d4642f74cbe49b9e1ee53cb3e9b7d2916fba6443d2c",
-    "2026-12-29-departures-cover.jpg": "d7120b1f3a9da5d3ef1ab1f925fbae2c8220ff23cfe8949f85168d69bd970aa8"
-   }
-  },
-  {
-   "date": "2026-12-30",
-   "not_before": "11:30",
-   "name": "2026-12-30-big-order",
-   "video_url": "https://2cmkv64jjh-code.github.io/constantstream-media/reels/2026-12-30-big-order.mp4",
-   "cover_url": "https://2cmkv64jjh-code.github.io/constantstream-media/reels/2026-12-30-big-order-cover.jpg",
-   "story": true,
-   "caption": "The best call you get all year can also empty the account.\nMaterials come first. Then the crew. The customer often pays last.\nBefore you say yes, add up what the job costs you before the first payment lands.\nSave this for your next big order.\n\nApply at constantstream.inc. Link in bio.\nFunding subject to underwriting review. Not all businesses qualify. Some products are purchases of future receivables, not loans.\n\n#smallbusinessowner #cashflow #businessgrowth #workingcapital #smallbusinesstips #contractorlife #businessowner",
-   "sha256": {
-    "2026-12-30-big-order.mp4": "fc8d4979d626c86529abbf88387e50d4b5816b8dcfc0b78d5f578438b95e20e3",
-    "2026-12-30-big-order-cover.jpg": "a82a72855b6978307be2b65e8aa15ca839a156fbd1e69210bc32f85256c87928"
-   }
-  },
-  {
    "date": "2026-12-31",
    "not_before": "11:30",
    "name": "2026-12-31-shoebox",
@@ -338,6 +312,110 @@
    "sha256": {
     "2027-01-23-dominoes.mp4": "88a2ddca30d4c1eb05ede6a04dd46d0732861af114496c982f69af1a2bdcb6e1",
     "2027-01-23-dominoes-cover.jpg": "5234c6e74745f8d1d0d554241da4a999a0879ceb2ab66185566d0949899ba2f8"
+   }
+  },
+  {
+   "date": "2027-01-24",
+   "not_before": "11:30",
+   "name": "2027-01-24-let-go",
+   "video_url": "https://2cmkv64jjh-code.github.io/constantstream-media/reels/2027-01-24-let-go.mp4",
+   "cover_url": "https://2cmkv64jjh-code.github.io/constantstream-media/reels/2027-01-24-let-go-cover.jpg",
+   "story": true,
+   "caption": "“Best job I never took.”\n\nSome jobs look great and still need more people, more materials and more cash up front than a business can carry.\n\nBig is good when you can float it. When you can't, no is a business decision.\n\nWhich job should you have let go?\n\nApply at constantstream.inc. Link in bio.\n\nFunding subject to underwriting review. Not all businesses qualify. Some products are purchases of future receivables, not loans.\n\n#smallbusinessowner #smallbusiness #contractorlife #cashflow #businessowner #entrepreneur #selfemployed",
+   "sha256": {
+    "2027-01-24-let-go.mp4": "3054286d82758aef87350ca6e9ff2f291a81897339f100a1f1d596d476412dd1",
+    "2027-01-24-let-go-cover.jpg": "304f1374af749115ea2c189d3a943ffc9992711d51e88c0ee9e58b9ec2a44e81"
+   }
+  },
+  {
+   "date": "2027-01-25",
+   "not_before": "11:30",
+   "name": "2027-01-25-five-oclock",
+   "video_url": "https://2cmkv64jjh-code.github.io/constantstream-media/reels/2027-01-25-five-oclock.mp4",
+   "cover_url": "https://2cmkv64jjh-code.github.io/constantstream-media/reels/2027-01-25-five-oclock-cover.jpg",
+   "story": true,
+   "caption": "“Today only” has a way of coming back tomorrow.\n\nNot always. Some offers really do expire, and terms can change.\n\nSo ask. What changes after the deadline, and why? Does the total change? Can you get that in writing?\n\nSave this for the next call with a countdown in it.\n\nApply at constantstream.inc. Link in bio.\n\nFunding subject to underwriting review. Not all businesses qualify. Some products are purchases of future receivables, not loans.\n\n#smallbusinessowner #smallbusiness #businessfunding #businessowner #workingcapital #entrepreneur #businesstips",
+   "sha256": {
+    "2027-01-25-five-oclock.mp4": "0b47ae972d71b9bb76498bf8170ad3e7e373129ab9ee6dbd44045cad15a60ec5",
+    "2027-01-25-five-oclock-cover.jpg": "2bdfcd1ee1fef5654e72bb276bf509676fa5363d4a03da1b642a5dfcc965fc59"
+   }
+  },
+  {
+   "date": "2027-01-26",
+   "not_before": "11:30",
+   "name": "2027-01-26-vending",
+   "video_url": "https://2cmkv64jjh-code.github.io/constantstream-media/reels/2027-01-26-vending.mp4",
+   "cover_url": "https://2cmkv64jjh-code.github.io/constantstream-media/reels/2027-01-26-vending-cover.jpg",
+   "story": true,
+   "caption": "You hold the date. You order the materials. You turn other work away.\n\nA deposit says the job is real on both sides.\n\nHow much you can ask for, and when, depends on your trade and where you work. Check the rules first, then put it in the quote.\n\nWhat do you say when you ask for one?\n\nApply at constantstream.inc. Link in bio.\n\nFunding subject to underwriting review. Not all businesses qualify. Some products are purchases of future receivables, not loans.\n\n#smallbusinessowner #smallbusiness #contractorlife #cashflow #freelancelife #tradesbusiness #businessowner",
+   "sha256": {
+    "2027-01-26-vending.mp4": "b45a2c682881b13082ef14368f75182121d27fb00ea16a736c86d60ac0d674bb",
+    "2027-01-26-vending-cover.jpg": "1adfdd86d618a1e0f2e1b1556a87a82dcb0d4124a8fd3c318f3d0841ba7c6d0b"
+   }
+  },
+  {
+   "date": "2027-01-27",
+   "not_before": "11:30",
+   "name": "2027-01-27-bobblehead",
+   "video_url": "https://2cmkv64jjh-code.github.io/constantstream-media/reels/2027-01-27-bobblehead.mp4",
+   "cover_url": "https://2cmkv64jjh-code.github.io/constantstream-media/reels/2027-01-27-bobblehead-cover.jpg",
+   "story": true,
+   "caption": "Everyone has nodded at a word they didn't know.\n\nFunding is full of them. If it can't be said in plain words, you want to find that out before you sign, not after.\n\n“Sorry, what does that mean?” is a perfectly good question. Ask us, too.\n\nWhich money word made you nod?\n\nApply at constantstream.inc. Link in bio.\n\nFunding subject to underwriting review. Not all businesses qualify. Some products are purchases of future receivables, not loans.\n\n#smallbusinessowner #businessfunding #smallbusiness #workingcapital #businessowner #entrepreneur #moneytalk",
+   "sha256": {
+    "2027-01-27-bobblehead.mp4": "6e2edbb5022fc4df8d22fd9bde97bc4d3e4d2d27f745b6e5ffafbf1539d603af",
+    "2027-01-27-bobblehead-cover.jpg": "13733deb9e2d96e070dbd552d7aa26511941d9438203af89e3ca876a766e39ce"
+   }
+  },
+  {
+   "date": "2027-01-28",
+   "not_before": "11:30",
+   "name": "2027-01-28-while-here",
+   "video_url": "https://2cmkv64jjh-code.github.io/constantstream-media/reels/2027-01-28-while-here.mp4",
+   "cover_url": "https://2cmkv64jjh-code.github.io/constantstream-media/reels/2027-01-28-while-here-cover.jpg",
+   "story": true,
+   "caption": "“While you're here.” Few words have added more hours to a job.\n\nSay yes if you want the work. Just write it down first: what was added, what it costs, how many more days it takes, and a yes from the customer.\n\nSome places want extra work signed before it starts, so check your local rules.\n\nWhat's the biggest “while you're here” you ever got?\n\nApply at constantstream.inc. Link in bio.\n\nFunding subject to underwriting review. Not all businesses qualify. Some products are purchases of future receivables, not loans.\n\n#contractorlife #remodeling #tradesbusiness #smallbusinessowner #smallbusiness #handyman #businessowner",
+   "sha256": {
+    "2027-01-28-while-here.mp4": "78497f56a25e8df274cf253e6784e74c51a93334492a396a7c0583870ba10567",
+    "2027-01-28-while-here-cover.jpg": "094dcc9f702552f7d1380f6b85bdff79871741747b370438e1cd5f8e277d4e1f"
+   }
+  },
+  {
+   "date": "2027-01-29",
+   "not_before": "11:30",
+   "name": "2027-01-29-revolving-door",
+   "video_url": "https://2cmkv64jjh-code.github.io/constantstream-media/reels/2027-01-29-revolving-door.mp4",
+   "cover_url": "https://2cmkv64jjh-code.github.io/constantstream-media/reels/2027-01-29-revolving-door-cover.jpg",
+   "story": true,
+   "caption": "Paid it off? Nice work.\n\nIf there's a next time, give the money a job first: a truck, a new hire, a big order. Coming back for a good reason makes sense.\n\nNo reason yet? Then there's no rush.\n\nWhat would you use it for?\n\nApply at constantstream.inc. Link in bio.\n\nFunding subject to underwriting review. Not all businesses qualify. Some products are purchases of future receivables, not loans.\n\n#smallbusiness #smallbusinessowner #businessowner #businessfunding #workingcapital #cashflow #entrepreneur",
+   "sha256": {
+    "2027-01-29-revolving-door.mp4": "ebaad02009ad3d7951efaeaf33f09bc4f37f6c91f00997c5ac84819ae0d2f88d",
+    "2027-01-29-revolving-door-cover.jpg": "9810eae25fb18727415dc7f81d1ca3940cae7723249fd6ac47fe53f69098230c"
+   }
+  },
+  {
+   "date": "2027-01-30",
+   "not_before": "11:30",
+   "name": "2027-01-30-thin-layer",
+   "video_url": "https://2cmkv64jjh-code.github.io/constantstream-media/reels/2027-01-30-thin-layer.mp4",
+   "cover_url": "https://2cmkv64jjh-code.github.io/constantstream-media/reels/2027-01-30-thin-layer-cover.jpg",
+   "story": true,
+   "caption": "The rent, the wages and the stock cost what they cost yesterday.\n\nSo a discount comes out of the thin layer on top. Yours.\n\nA sale can still pay off when it brings in enough extra orders. Do that sum before you print the sign.\n\nWhat do you offer instead of money off?\n\nApply at constantstream.inc. Link in bio.\n\nFunding subject to underwriting review. Not all businesses qualify. Some products are purchases of future receivables, not loans.\n\n#smallbusinessowner #smallbusiness #pricing #retailbusiness #bakeryowner #cashflow #businessowner",
+   "sha256": {
+    "2027-01-30-thin-layer.mp4": "a36f8a66c3d1183dbb674a7cd54f3711523ad3d3fb80c7ad5bf19335ce9c7b69",
+    "2027-01-30-thin-layer-cover.jpg": "9c821f54aafbe43cba49d643ebc8982b3fc07ec390faafa71ebb336e2fa5aedc"
+   }
+  },
+  {
+   "date": "2027-01-31",
+   "not_before": "11:30",
+   "name": "2027-01-31-drive-home",
+   "video_url": "https://2cmkv64jjh-code.github.io/constantstream-media/reels/2027-01-31-drive-home.mp4",
+   "cover_url": "https://2cmkv64jjh-code.github.io/constantstream-media/reels/2027-01-31-drive-home-cover.jpg",
+   "story": true,
+   "caption": "The job ends. The day doesn't.\n\nThere's the loading up, the fuel, and the long way back in the dark. That's work too, even if it never shows on the invoice.\n\nSome owners add a trip charge. Some set a minimum job. Some draw a line on the map.\n\nHow do you charge for the road?\n\nApply at constantstream.inc. Link in bio.\n\nFunding subject to underwriting review. Not all businesses qualify. Some products are purchases of future receivables, not loans.\n\n#contractorlife #smallbusinessowner #tradesbusiness #smallbusiness #fieldservice #pricing #selfemployed",
+   "sha256": {
+    "2027-01-31-drive-home.mp4": "ec1e33537a8f1e1b13dfb9f33da18060b8cc8761cb8dcff5317943a290d15421",
+    "2027-01-31-drive-home-cover.jpg": "16d27356803ce3772ecaeac0c18ad5a0881f3e07db453596255b3343d8a1a554"
    }
   }
  ]
