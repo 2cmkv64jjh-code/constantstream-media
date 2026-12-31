@@ -3,19 +3,6 @@
  "time_zone": "America/New_York",
  "posts": [
   {
-   "date": "2026-12-31",
-   "not_before": "11:30",
-   "name": "2026-12-31-shoebox",
-   "video_url": "https://2cmkv64jjh-code.github.io/constantstream-media/reels/2026-12-31-shoebox.mp4",
-   "cover_url": "https://2cmkv64jjh-code.github.io/constantstream-media/reels/2026-12-31-shoebox-cover.jpg",
-   "story": true,
-   "caption": "Every receipt in that box is a decision you made.\nSome were easy. Some kept you up.\nTogether they made something that wasn't there before.\nWhat did you build this year? Tell us below. We'd like to know.\n\n#smallbusinessowner #smallbusiness #entrepreneur #businessowner #smallbusinesslife #newyearseve",
-   "sha256": {
-    "2026-12-31-shoebox.mp4": "3cb63aff2418126e87eed2a73dcffba766fd099912e3bd6369adf6f13d9113a1",
-    "2026-12-31-shoebox-cover.jpg": "904cd44fce5a3d8e729aadc5396e8aad8171e386379d2e4cbc6c4f72bf84792a"
-   }
-  },
-  {
    "date": "2027-01-01",
    "not_before": "11:30",
    "name": "2027-01-01-landlord",
